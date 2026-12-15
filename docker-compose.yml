@@ -1,0 +1,17 @@
+# Lab-only. The checker is published on localhost only.
+services:
+  workstation:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: ics-ctf-workstation:latest
+    container_name: ics-ctf-workstation
+    ports:
+      - "127.0.0.1:8080:8080"
+    network_mode: bridge
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true

@@ -1,0 +1,9 @@
+RIVERBEND UTILITIES - OT CHANGE MANAGEMENT EXTRACT (Lift Station 3, PLC LS3-PLC1)
+
+MOC-2291  2025-11-03  APPROVED   LIFT_STATION r7  lead/lag swap via HMI bit1; no setpoint changes
+          approved artifact sha256: 5790b4af1dc2b64c235b59a28457be6f3c99dfaef94290e222867fa89d39ce99
+MOC-2307  2025-12-01  REJECTED   request to raise HiHi limit to 99% (reason: below overflow margin; PSSR required)
+
+No other changes to LS3-PLC1 are approved as of 2026-01-06.
+
+Program upload performed 2026-01-06 by IR team from LS3-PLC1 -> LIFT_STATION_running_on_plc.st

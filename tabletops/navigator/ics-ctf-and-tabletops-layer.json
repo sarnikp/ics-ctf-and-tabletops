@@ -1,0 +1,238 @@
+{
+  "name": "ICS CTF + IR tabletop coverage",
+  "versions": {
+    "layer": "4.5",
+    "navigator": "5.1.0",
+    "attack": "20.1"
+  },
+  "domain": "ics-attack",
+  "description": "Techniques exercised by the challenges and tabletops in ics-ctf-and-tabletops. Score = number of exercises.",
+  "gradient": {
+    "colors": [
+      "#dbeafe",
+      "#1d4ed8"
+    ],
+    "minValue": 0,
+    "maxValue": 4
+  },
+  "techniques": [
+    {
+      "techniqueID": "T0801",
+      "score": 1,
+      "comment": "04-s7comm-plc-stop",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0809",
+      "score": 2,
+      "comment": "TT01-ransomware-it-to-ot, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0813",
+      "score": 2,
+      "comment": "04-s7comm-plc-stop, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0814",
+      "score": 1,
+      "comment": "TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0815",
+      "score": 2,
+      "comment": "TT01-ransomware-it-to-ot, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0816",
+      "score": 2,
+      "comment": "04-s7comm-plc-stop, TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0821",
+      "score": 1,
+      "comment": "05-plc-logic-review",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0822",
+      "score": 1,
+      "comment": "TT02-vendor-remote-access-setpoint",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0823",
+      "score": 1,
+      "comment": "TT02-vendor-remote-access-setpoint",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0826",
+      "score": 2,
+      "comment": "03-dnp3-direct-operate, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0827",
+      "score": 1,
+      "comment": "TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0828",
+      "score": 2,
+      "comment": "TT01-ransomware-it-to-ot, TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0829",
+      "score": 1,
+      "comment": "TT01-ransomware-it-to-ot",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0831",
+      "score": 4,
+      "comment": "01-modbus-rogue-write, 03-dnp3-direct-operate, TT02-vendor-remote-access-setpoint, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0832",
+      "score": 1,
+      "comment": "06-historian-forensics",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0836",
+      "score": 4,
+      "comment": "01-modbus-rogue-write, 05-plc-logic-review, 06-historian-forensics, TT02-vendor-remote-access-setpoint",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0837",
+      "score": 1,
+      "comment": "05-plc-logic-review",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0840",
+      "score": 1,
+      "comment": "02-modbus-recon",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0843",
+      "score": 1,
+      "comment": "TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0846",
+      "score": 2,
+      "comment": "02-modbus-recon, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0848",
+      "score": 1,
+      "comment": "03-dnp3-direct-operate",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0858",
+      "score": 2,
+      "comment": "04-s7comm-plc-stop, TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0859",
+      "score": 3,
+      "comment": "06-historian-forensics, TT01-ransomware-it-to-ot, TT02-vendor-remote-access-setpoint",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0866",
+      "score": 1,
+      "comment": "TT01-ransomware-it-to-ot",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0867",
+      "score": 1,
+      "comment": "TT01-ransomware-it-to-ot",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0878",
+      "score": 1,
+      "comment": "TT02-vendor-remote-access-setpoint",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0879",
+      "score": 1,
+      "comment": "06-historian-forensics",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0880",
+      "score": 2,
+      "comment": "05-plc-logic-review, TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0882",
+      "score": 1,
+      "comment": "TT01-ransomware-it-to-ot",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0886",
+      "score": 1,
+      "comment": "TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0888",
+      "score": 2,
+      "comment": "02-modbus-recon, 04-s7comm-plc-stop",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0889",
+      "score": 2,
+      "comment": "05-plc-logic-review, TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1692.001",
+      "score": 4,
+      "comment": "01-modbus-rogue-write, 03-dnp3-direct-operate, TT02-vendor-remote-access-setpoint, TT04-substation-loss-of-view",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1692.002",
+      "score": 1,
+      "comment": "06-historian-forensics",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1693.001",
+      "score": 1,
+      "comment": "TT03-safety-system-tampering",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1701.005",
+      "score": 1,
+      "comment": "TT03-safety-system-tampering",
+      "enabled": true
+    }
+  ],
+  "legendItems": [],
+  "showTacticRowBackground": true
+}

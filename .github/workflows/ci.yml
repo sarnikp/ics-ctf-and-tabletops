@@ -1,0 +1,46 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Artifacts reproducible + solvers recover every flag
+        run: python -m unittest discover -s tests -v
+      - name: ATT&CK for ICS references are current
+        run: python tools/attack_ics.py validate
+      - name: Navigator layer is up to date
+        run: |
+          python tools/attack_ics.py layer
+          git diff --exit-code tabletops/navigator/
+      - name: Wireshark dissects every PCAP without malformed packets
+        run: |
+          sudo apt-get update -q
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q tshark
+          for f in challenges/*/files/*.pcap; do
+            bad=$(tshark -r "$f" -Y "_ws.malformed || _ws.expert.severity >= 8388608" 2>/dev/null | wc -l)
+            echo "$f: $bad malformed/error frames"
+            test "$bad" -eq 0
+          done
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build workstation image
+        run: docker build -f docker/Dockerfile -t ics-ctf-workstation .
+      - name: Smoke test flag checker and tshark
+        run: |
+          docker run --rm ics-ctf-workstation python3 /ctf/tools/ctf.py list
+          docker run --rm ics-ctf-workstation tshark -r /ctf/challenges/01-modbus-rogue-write/files/rogue_write.pcap -c 3
+          docker run --rm ics-ctf-workstation sh -c 'test ! -d /ctf/solutions'

@@ -1,0 +1,15 @@
+2026-01-05T01:58:02Z HMI-02 INFO  user=op.kowal       action=LOGIN        result=SUCCESS src=10.40.2.21
+2026-01-05T02:03:44Z HMI-02 INFO  user=op.kowal       action=ACK_ALARM    tag=FIT201.LO result=SUCCESS
+2026-01-05T02:09:15Z EWS-01 INFO  user=eng.nowak      action=LOGIN        result=SUCCESS src=10.40.3.10
+2026-01-05T02:09:51Z EWS-01 INFO  user=eng.nowak      action=ONLINE_VIEW  target=PLC-100 result=SUCCESS
+2026-01-05T02:11:02Z EWS-01 INFO  user=eng.nowak      action=LOGOUT       result=SUCCESS
+2026-01-05T02:14:27Z HIST-01 WARN user=svc_hist_bkp   action=LOGIN        result=FAILURE src=10.40.9.88 reason=bad_password
+2026-01-05T02:14:31Z HIST-01 WARN user=svc_hist_bkp   action=LOGIN        result=FAILURE src=10.40.9.88 reason=bad_password
+2026-01-05T02:14:40Z HIST-01 INFO user=svc_hist_bkp   action=LOGIN        result=SUCCESS src=10.40.9.88
+2026-01-05T02:15:03Z HIST-01 INFO user=svc_hist_bkp   action=OPC_BROWSE   target=PLC-100 result=SUCCESS
+2026-01-05T02:17:38Z HIST-01 INFO user=svc_hist_bkp   action=TAG_OVERRIDE tag=LIT101.PV mode=SUBSTITUTE result=SUCCESS
+2026-01-05T02:19:09Z HMI-02 INFO  user=svc_hist_bkp   action=WRITE        tag=LIC101.SP old=650.0 new=1250.0 result=SUCCESS src=10.40.9.88
+2026-01-05T02:21:30Z HMI-02 INFO  user=op.kowal       action=VIEW_TREND   tag=LIT101.PV result=SUCCESS
+2026-01-05T02:40:12Z HMI-02 WARN  system              action=ALARM        tag=LIT301.HI state=ACTIVE
+2026-01-05T02:41:05Z HMI-02 INFO  user=op.kowal       action=ACK_ALARM    tag=LIT301.HI result=SUCCESS
+2026-01-05T02:52:44Z HIST-01 INFO user=svc_hist_bkp   action=LOGOUT       result=SUCCESS

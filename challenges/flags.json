@@ -1,0 +1,53 @@
+{
+  "salt": "ics-ctf-and-tabletops-v1",
+  "challenges": [
+    {
+      "id": "01-modbus-rogue-write",
+      "title": "Rogue Write",
+      "category": "Modbus/TCP",
+      "difficulty": "beginner",
+      "points": 100,
+      "flag_sha256": "7243c5afe4d458f75d42e5adf1e8b74c8ae5441660be4ee93a6c7c8af5aa5347"
+    },
+    {
+      "id": "02-modbus-recon",
+      "title": "Who's Knocking on 502?",
+      "category": "Modbus/TCP",
+      "difficulty": "beginner",
+      "points": 150,
+      "flag_sha256": "949c3a5b45532b66500188850149f8bf9745a408adf3ce1f2bd5f135de8d0664"
+    },
+    {
+      "id": "03-dnp3-direct-operate",
+      "title": "Breaker 3 Opened Itself",
+      "category": "DNP3",
+      "difficulty": "intermediate",
+      "points": 200,
+      "flag_sha256": "2ee27314687f07acf6eca51778731d81858eb5280db7ac408ea0bd260c125d4a"
+    },
+    {
+      "id": "04-s7comm-plc-stop",
+      "title": "Line 2 Went Quiet",
+      "category": "S7comm",
+      "difficulty": "intermediate",
+      "points": 200,
+      "flag_sha256": "96b2ebc22acc02f6be971a09cf1fea17c486a4b641d79eb9924b9db089a6a4cf"
+    },
+    {
+      "id": "05-plc-logic-review",
+      "title": "Vendor Diagnostic Hook",
+      "category": "IEC 61131-3 ST",
+      "difficulty": "intermediate",
+      "points": 250,
+      "flag_sha256": "3c701355a4859432511a6851a3f91dcbaeac466fb717c1332aa03e89922b8133"
+    },
+    {
+      "id": "06-historian-forensics",
+      "title": "The Level Was Fine. Until It Wasn't.",
+      "category": "Historian + audit logs",
+      "difficulty": "intermediate",
+      "points": 300,
+      "flag_sha256": "0f16bb581f09258fce6d97fcd9f4cdb6ca3311388d7ca60fb9f27be1a628dffb"
+    }
+  ]
+}
